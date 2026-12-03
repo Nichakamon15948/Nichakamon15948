@@ -12,7 +12,8 @@
       </ul>
     </td>
     <td width="25%" align="center" valign="middle">
-      <img src="./doraemon.svg" width="130" alt="Doraemon Pixel" />
+      <!-- เรียกใช้งานไฟล์รูปภาพจากในคลัง (Repository) เดียวกัน -->
+      <img src="./doraemon.png" width="130" alt="Doraemon Pixel" />
     </td>
   </tr>
 </table>
@@ -37,6 +38,7 @@
 ---
 
 <p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Nichakamon15948&show_icons=true&bg_color=faf6f2&title_color=7f5539&text_color=5e503f&icon_color=b08968&border_color=e6ccb2&hide_title=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nichakamon15948&layout=compact&bg_color=faf6f2&title_color=7f5539&text_color=5e503f&border_color=e6ccb2" />
+  <!-- สถิติ GitHub คุมโทนอุ่นสไตล์คาเฟ่ -->
+  <img height="160" src="https://streak-stats.demolab.com/?user=Nichakamon15948&background=FAF6F2&border=E6CCB2&ring=B08968&fire=7F5539&currStreakNum=5E503F&sideNums=5E503F&currStreakLabel=7F5539&sideLabels=7F5539&dates=9C6644" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nichakamon15948&theme=solarized_light" />
 </p>
