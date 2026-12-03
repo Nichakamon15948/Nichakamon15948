@@ -12,8 +12,7 @@
       </ul>
     </td>
     <td width="25%" align="center" valign="middle">
-      <!-- เรียกใช้งานไฟล์รูปภาพจากในคลัง (Repository) เดียวกัน -->
-      <img src="./doraemon.png" width="130" alt="Doraemon Pixel" />
+      <img src="https://media.giphy.com/media/11j5OF7BTglVkc/giphy.gif" width="140" alt="Doraemon Pixel" />
     </td>
   </tr>
 </table>
@@ -38,7 +37,6 @@
 ---
 
 <p align="left">
-  <!-- สถิติ GitHub คุมโทนอุ่นสไตล์คาเฟ่ -->
   <img height="160" src="https://streak-stats.demolab.com/?user=Nichakamon15948&background=FAF6F2&border=E6CCB2&ring=B08968&fire=7F5539&currStreakNum=5E503F&sideNums=5E503F&currStreakLabel=7F5539&sideLabels=7F5539&dates=9C6644" />
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nichakamon15948&theme=solarized_light" />
 </p>
