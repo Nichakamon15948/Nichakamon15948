@@ -12,8 +12,7 @@
       </ul>
     </td>
     <td width="25%" align="center" valign="middle">
-      <!-- รูปโดราเอม่อนพิกเซลบินคอปเตอร์ไม้ไผ่ ขยับขึ้น-ลงผ่าน GIF สำเร็จรูป -->
-      <img src="https://i.imgur.com/8QzXkP8.gif" width="140" alt="Doraemon Pixel Flying" />
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cat%20with%20Wry%20Smile.png" width="120" alt="Cute Cat" />
     </td>
   </tr>
 </table>
@@ -38,7 +37,6 @@
 ---
 
 <p align="left">
-  <!-- การ์ดสถิติต่าง ๆ -->
   <img height="160" src="https://streak-stats.demolab.com/?user=Nichakamon15948&background=FAF6F2&border=E6CCB2&ring=B08968&fire=7F5539&currStreakNum=5E503F&sideNums=5E503F&currStreakLabel=7F5539&sideLabels=7F5539&dates=9C6644" />
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nichakamon15948&theme=solarized_light" />
 </p>
