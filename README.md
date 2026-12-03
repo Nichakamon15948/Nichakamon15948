@@ -3,16 +3,17 @@
     <td width="75%" valign="top">
       <h3>Hi, I'm Ming ☕</h3>
       <p>
-        3rd-year CS/IT student at <b>Kasetsart University Sriracha Campus</b>.<br>
-        I enjoy building web & mobile apps, exploring Edge AI, and coding at cozy cafés.
+        Welcome to my GitHub! I'm a 3rd-year CS/IT student at <b>Kasetsart University Sriracha Campus</b>.<br>
+        Feel free to explore my repositories—mostly focused on full-stack web & mobile apps, data science, and Edge AI projects.
       </p>
       <ul>
-        <li>🌱 Currently working on: <b>AI Fall-Down Detection</b> & full-stack web projects</li>
-        <li>📫 Reach me at: <code>nichakamon.ta@ku.th</code></li>
+        <li>💻 <b>Featured Works:</b> Mobile & Web Applications, AI Fall-Down Detection System</li>
+        <li>✨ <b>Interests:</b> Software Development, Computer Vision, and UI/UX Design</li>
+        <li>📫 <b>Contact:</b> <code>nichakamon.ta@ku.th</code></li>
       </ul>
     </td>
     <td width="25%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Cat%20with%20Wry%20Smile.png" width="120" alt="Cute Cat" />
+      <img src="ลบข้อความนี้แล้วลากรูปโดราเอม่อนมาวางแทน" width="130" alt="Doraemon Pixel" />
     </td>
   </tr>
 </table>
