@@ -12,7 +12,7 @@
       </ul>
     </td>
     <td width="25%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/11j5OF7BTglVkc/giphy.gif" width="140" alt="Doraemon Pixel" />
+      <img src="ใส่ลิงก์รูปโดราเอม่อนที่นี่" width="130" alt="Doraemon Pixel" />
     </td>
   </tr>
 </table>
