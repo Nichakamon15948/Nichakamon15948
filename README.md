@@ -65,9 +65,14 @@ Hands-on experience building **Edge AI / Pose Estimation** systems alongside **f
 
 ---
 
-### 📊 Café Activity
+### 🐍 Café Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nichakamon15948&show_icons=true&title_color=6F4E37&icon_color=8B5A2B&text_color=4A3728&bg_color=FFFDF9&border_color=D7CCC8" alt="GitHub Stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nichakamon15948&layout=compact&title_color=6F4E37&text_color=4A3728&bg_color=FFFDF9&border_color=D7CCC8" alt="Top Languages" height="160" />
+  <img src="https://komarev.com/ghpvc/?username=Nichakamon15948&label=Café%20Visitors&color=8B5A2B&style=for-the-badge" alt="Profile Views" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nichakamon15948/Nichakamon15948/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nichakamon15948/Nichakamon15948/output/github-snake.svg">
+  <img alt="github snake animation" src="https://raw.githubusercontent.com/Nichakamon15948/Nichakamon15948/output/github-snake.svg">
+</picture>
