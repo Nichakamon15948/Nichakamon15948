@@ -1,11 +1,11 @@
 <div align="center">
 
+<img src="./anime-dance.gif" width="140" alt="anime-dance" />
+
 ### ☕ Hi, I'm Nichakamon Tapaohirun (Ming) 🥐
 *Brewing code, Edge AI & full-stack ideas one cup at a time.*
 
 </div>
-
-<img align="right" src="./anime-dance.gif" width="115" alt="anime-dance" />
 
 A 3rd-year Computer Science / IT student at **Kasetsart University Sriracha Campus**.  
 I love turning ideas into working **full-stack web & mobile applications**, experimenting with **Edge AI**, and writing code in cozy café corners.
@@ -17,8 +17,6 @@ I love turning ideas into working **full-stack web & mobile applications**, expe
 [![EMAIL](https://img.shields.io/badge/Email-nichakamon.ta%40ku.th-8B5A2B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nichakamon.ta@ku.th)
 [![LINKEDIN](https://img.shields.io/badge/LinkedIn-Connect-6F4E37?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LINK_LINKEDIN_ของคุณ)
 [![RESUME](https://img.shields.io/badge/Resume-PDF-A47148?style=for-the-badge&logo=readthedocs&logoColor=white)](LINK_RESUME_ของคุณ)
-
-<br clear="right" />
 
 ---
 
