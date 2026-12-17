@@ -14,7 +14,6 @@ Third-year undergraduate student majoring in **Digital Science and Technology**,
 
 [![EMAIL](https://img.shields.io/badge/Email-nichakamon.ta%40ku.th-8B5A2B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nichakamon.ta@ku.th)
 [![LINKEDIN](https://img.shields.io/badge/LinkedIn-Connect-6F4E37?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LINK_LINKEDIN_ของคุณ)
-[![RESUME](https://img.shields.io/badge/Resume-PDF-A47148?style=for-the-badge&logo=readthedocs&logoColor=white)](LINK_RESUME_ของคุณ)
 
 ---
 
@@ -25,10 +24,6 @@ I have hands-on experience developing **Edge AI and Pose Estimation** systems al
 ---
 
 ### Featured Projects
-
-* **[AFD Care — Edge AI Fall-Down Detection System](https://github.com/Nichakamon15948/LINK_REPO_AFD_CARE)** · *([Demo Video](LINK_DEMO_AFD_CARE))*
-  * An intelligent CCTV fall-detection system performing Edge AI inference on **Orange Pi Zero 3** using **YOLO**, **COCO-17 Pose Estimation**, and a temporal **ONNX** model.
-  * Integrated with **FastAPI**, **Laravel**, **React**, **Flutter**, **PostgreSQL**, and **Redis**, with real-time alert notifications via the **Telegram Bot API**.
 
 * **[Optic Store Management App (`ming-optic-app`)](https://github.com/Nichakamon15948/ming-optic-app)** · *([Screenshots / Docs](LINK_DOCS_OPTIC_APP))*
   * A full-stack web and mobile application designed for optical retail operations, inventory management, and customer records.
