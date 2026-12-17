@@ -2,17 +2,15 @@
 
 <img src="./anime-dance.gif" width="140" alt="anime-dance" />
 
-### ☕ Hi, I'm Nichakamon Tapaohirun (Ming) 🥐
-*Brewing code, Edge AI & full-stack ideas one cup at a time.*
+### Nichakamon Tapaohirun (Ming)
 
 </div>
 
-A 3rd-year Computer Science / IT student at **Kasetsart University Sriracha Campus**.  
-I love turning ideas into working **full-stack web & mobile applications**, experimenting with **Edge AI**, and writing code in cozy café corners.
+Third-year undergraduate student majoring in **Digital Science and Technology**, Faculty of Science, **Kasetsart University Sriracha Campus**.
 
-* 🌱 **Currently brewing:** Computer Vision / Edge AI & full-stack web projects
-* 🍰 **Looking for:** Real-world engineering experience, constructive feedback & co-op / team opportunities
-* 💌 **Say hello:** `nichakamon.ta@ku.th`
+* **Current Focus:** Computer Vision, Edge AI, and full-stack web & mobile development
+* **Seeking:** Cooperative education (Co-op) / internship opportunities, hands-on software engineering experience, and collaborative team projects
+* **Contact:** `nichakamon.ta@ku.th`
 
 [![EMAIL](https://img.shields.io/badge/Email-nichakamon.ta%40ku.th-8B5A2B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nichakamon.ta@ku.th)
 [![LINKEDIN](https://img.shields.io/badge/LinkedIn-Connect-6F4E37?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LINK_LINKEDIN_ของคุณ)
@@ -20,31 +18,31 @@ I love turning ideas into working **full-stack web & mobile applications**, expe
 
 ---
 
-### 🧸 About Me
+### About Me
 
-Hands-on experience building **Edge AI / Pose Estimation** systems alongside **full-stack web & mobile** applications. I enjoy learning new tools, collaborating with teammates, and growing from real-world projects—ideally with a warm drink nearby.
-
----
-
-### 🍮 Featured Projects (House Specials)
-
-* **📹 [AFD Care — Edge AI Fall-Down Detection System](https://github.com/Nichakamon15948/LINK_REPO_AFD_CARE)** · *([Demo Video](LINK_DEMO_AFD_CARE))*
-  * An intelligent CCTV fall-detection system running Edge AI inference on **Orange Pi Zero 3** using **YOLO**, **COCO-17 Pose Estimation**, and a temporal **ONNX** model.
-  * Integrated with **FastAPI**, **Laravel**, **React**, **Flutter**, **PostgreSQL**, **Redis**, and instant alerts via **Telegram Bot API**.
-
-* **👓 [Optic Store Management App (`ming-optic-app`)](https://github.com/Nichakamon15948/ming-optic-app)** · *([Screenshots / Docs](LINK_DOCS_OPTIC_APP))*
-  * A full-stack web and mobile application designed for optical shop operations, inventory, and customer management.
-  * Built with a relational **MySQL** database, complete with system documentation and user manual.
+I have hands-on experience developing **Edge AI and Pose Estimation** systems alongside **full-stack web and mobile** applications. I am committed to continuous learning, effective team collaboration, and applying modern technologies to build reliable, real-world software solutions.
 
 ---
 
-### 🧋 Tech Menu (Skills & Tools)
+### Featured Projects
 
-* 💻 **Languages:** C, Python, JavaScript
-* 🌐 **Web & Mobile:** React, Flutter, Laravel, FastAPI
-* 🤖 **AI & Computer Vision:** YOLO, Pose Estimation, ONNX Runtime, OpenCV, Edge AI
-* 🗄️ **Databases & Cache:** MySQL, PostgreSQL, SQL Server, Redis *(Currently exploring Advanced Database Systems)*
-* 🛠️ **Dev & Workflow Tools:** Git, GitHub, Docker, VS Code, IntelliJ IDEA, Google Colab
+* **[AFD Care — Edge AI Fall-Down Detection System](https://github.com/Nichakamon15948/LINK_REPO_AFD_CARE)** · *([Demo Video](LINK_DEMO_AFD_CARE))*
+  * An intelligent CCTV fall-detection system performing Edge AI inference on **Orange Pi Zero 3** using **YOLO**, **COCO-17 Pose Estimation**, and a temporal **ONNX** model.
+  * Integrated with **FastAPI**, **Laravel**, **React**, **Flutter**, **PostgreSQL**, and **Redis**, with real-time alert notifications via the **Telegram Bot API**.
+
+* **[Optic Store Management App (`ming-optic-app`)](https://github.com/Nichakamon15948/ming-optic-app)** · *([Screenshots / Docs](LINK_DOCS_OPTIC_APP))*
+  * A full-stack web and mobile application designed for optical retail operations, inventory management, and customer records.
+  * Built on a relational **MySQL** database, complete with comprehensive system documentation and a user manual.
+
+---
+
+### Technical Skills & Tools
+
+* **Languages:** C, Python, JavaScript
+* **Web & Mobile:** React, Flutter, Laravel, FastAPI
+* **AI & Computer Vision:** YOLO, Pose Estimation, ONNX Runtime, OpenCV, Edge AI
+* **Databases & Cache:** MySQL, PostgreSQL, SQL Server, Redis *(Currently exploring Advanced Database Systems)*
+* **Development & Workflow Tools:** Git, GitHub, Docker, VS Code, IntelliJ IDEA, Google Colab
 
 <p>
   <img src="https://img.shields.io/badge/C-8B5A2B?style=for-the-badge&logo=c&logoColor=white" alt="C" />
@@ -65,10 +63,10 @@ Hands-on experience building **Edge AI / Pose Estimation** systems alongside **f
 
 ---
 
-### 🐍 Café Activity
+### GitHub Activity
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nichakamon15948&label=Café%20Visitors&color=8B5A2B&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Nichakamon15948&label=Profile%20Views&color=8B5A2B&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <picture>
